@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #fafafb;
+  color: #1f2937;
+}
+
+button {
+  background: #8b5cf6;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #7c3aed;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 60px;
+}

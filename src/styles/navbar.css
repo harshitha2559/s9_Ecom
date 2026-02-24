@@ -1,0 +1,26 @@
+.navbar {
+  background: #f8f7ff;
+  padding: 12px 40px;
+  border-bottom: 1px solid #eee;
+}
+
+.nav-list {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+  font-weight: 500;
+}
+
+.nav-list li {
+  cursor: pointer;
+  position: relative;
+}
+
+.nav-list li:hover {
+  color: #6a5acd;
+}
+
+.offer {
+  color: #ff4d6d;
+  font-weight: 600;
+}
